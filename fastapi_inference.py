@@ -1,27 +1,25 @@
 # fastapi_inference.py
-# Run: uvicorn fastapi_inference:app --host 0.0.0.0 --port 8000
 
 from fastapi import FastAPI
 from pydantic import BaseModel
-from transformers import AutoTokenizer, AutoModelForSequenceClassification
 import torch
 import numpy as np
 from functools import lru_cache
 
 app = FastAPI(title="Intent Classifier API")
 
+HF_MODEL = "afridi15/customer-support-intents"
+
 
 class PredictRequest(BaseModel):
     texts: list
 
 
-# HuggingFace model repo
-HF_MODEL = "afridi15/customer-support-intents"
-
-
-# 🔥 Lazy load model (prevents Railway timeout)
+# 🔥 IMPORTANT: Lazy import + lazy load model during runtime ONLY
 @lru_cache()
 def load_model():
+    from transformers import AutoTokenizer, AutoModelForSequenceClassification  # lazy import
+
     tokenizer = AutoTokenizer.from_pretrained(HF_MODEL)
     model = AutoModelForSequenceClassification.from_pretrained(HF_MODEL)
     model.eval()
@@ -35,7 +33,7 @@ def health():
 
 @app.post("/predict")
 def predict(req: PredictRequest):
-    tokenizer, model = load_model()  # Load model at runtime, not build time
+    tokenizer, model = load_model()  # loaded only at runtime
 
     enc = tokenizer(
         req.texts,
