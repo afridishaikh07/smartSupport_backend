@@ -1,0 +1,801 @@
+id,text,label
+1596,Mujhe complain karna hai,complaint
+1509,Mere account se double charge hua I need this resolved today.,billing
+1061,"hi, i need help",greeting
+1314,I want to initiate a refund,refund
+1387,Refund for my order,refund
+1044,"Hi, kya aap help kar sakte ho? Please respond soon.",greeting
+1371,"I canceled my order, need refund Please",refund
+1046,"Hi, Hi, I need help I tried contacting earlier.",greeting
+1567,i received the wrong item - user,complaint
+1660,"Please help, My order arrived late and damaged",complaint
+1391,"I returned the item, when will I get my money?",refund
+1788,FYI: Payment gateway failed Is there someone I can call?,technical_issue
+1603,FYI: I want a refnd and compensation,complaint
+1035,"Hello, mujhe assistance chahiye",greeting
+1646,Service bahut bekaar thi,complaint
+1459,How do I update my billing info?,billing
+1106,hey there,greeting
+1411,"Hi, Explain this transaction",billing
+1081,"Hi, kya aap help kar sakte ho?",greeting
+1649,This product is defective,complaint
+1409,Quick question: Payment failed but I was charged ASAP,billing
+1101,Hi team,greeting
+1777,The app is crashing,technical_issue
+1300,"I canceled my order, need refund",refund
+1502,FYI: Invoice for my order,billing
+1439,Invoice for my order,billing
+1483,"Please help, Payment receipt chahiye",billing
+1400,"Hi, I returned the item, when will I get my money?",refund
+1404,Mere account se double charge hua,billing
+1723,I am getting a 500 error,technical_issue
+1193,"Please help, Order tracking kar ke batao",order_status
+1707,Payment gateway failed,technical_issue
+1048,hi team,greeting
+1132,Hi,greeting
+1796,App not working after update,technical_issue
+1671,Payment gateway failed - user,technical_issue
+1612,Mujhe complain karna hai,complaint
+1780,Website shows an error,technical_issue
+1257,Quick question: I want to know delivery status Please,order_status
+1263,"Please help, Kya mera order dispatch ho gaya? - user",order_status
+1538,I want a refnd and compensation,complaint
+1744,"Hi, App freeze kar raha hai Thanks",technical_issue
+1329,Refund kab milega?,refund
+1703,App not working after update,technical_issue
+1566,Service bahut bekaar thi Thanks,complaint
+1601,"Please help, Mujhe complain karna hai",complaint
+1614,I received the wrong item,complaint
+1235,fyi: order status please please Is there someone I can call?,order_status
+1513,Payment failed but I was charged,billing
+1345,"please help, please process my refund",refund
+1552,This is unacceptable,complaint
+1294,How do I get a refund? Please respond soon.,refund
+1124,"FYI: Hi, I need help",greeting
+1203,Has my order shipped?,order_status
+1090,"Hello, mujhe assistance chahiye",greeting
+1126,Hi ASAP,greeting
+1151,please update on my order,order_status
+1052,"Quick question: Hello, mujhe assistance chahiye",greeting
+1076,Quick question: Hello,greeting
+1770,My coupon code isn't applying,technical_issue
+1259,Quick question: I want to know delivery status,order_status
+1622,Quick question: My order arrived late and damaged Please,complaint
+1491,Explain this transaction,billing
+1166,Quick question: Kya mera odrer dispatch ho gaya?,order_status
+1012,"Hi, kya aap help kar sakte ho?",greeting
+1381,Please process my refund,refund
+1251,I want to know delivery status,order_status
+1557,Quick question: I want a refund and compensation,complaint
+1001,FYI: Hi team Thanks Please respond soon.,greeting
+1540,I want to file a complaint,complaint
+1678,i am getting a 500 error - user,technical_issue
+1684,Website shows an error,technical_issue
+1060,Hi Please,greeting
+1308,"Hi, Refund status for order 9792",refund
+1370,I want to initiate a refund,refund
+1725,The app is crashing,technical_issue
+1577,Service bahut bekaar thi,complaint
+1782,App not working after update,technical_issue
+1629,Very disappointed with the service,complaint
+1234,Order ID 3868 - what's the status?,order_status
+1218,Track my order,order_status
+1435,mere account se double charge hua asap Please respond soon.,billing
+1058,hey there,greeting
+1750,"hi, payment gateway failed thanks",technical_issue
+1083,Hey there ASAP,greeting
+1716,Website shows an error - user,technical_issue
+1209,When will my order be delivered?,order_status
+1274,refnd for my odrer,refund
+1265,Mera order kab aayega? Please,order_status
+1141,My order hasn't arrived yet Thanks,order_status
+1593,This is unacceptable,complaint
+1361,"I returned the item, when will I get my money?",refund
+1487,explain this transaction,billing
+1002,"Hello, mujhe assistance chahiye",greeting
+1604,FYI: I received the wrong item,complaint
+1406,Explain this transaction,billing
+1514,Explain this transaction,billing
+1634,I want to speak to a manager,complaint
+1208,where is my order?,order_status
+1458,FYI: There is a charge I don't recognize Please,billing
+1173,order tracking kar ke batao - user,order_status
+1632,i want a refund and compensation please,complaint
+1216,Order status please,order_status
+1697,FYI: App not working after update,technical_issue
+1795,Payment gateway failed Thanks,technical_issue
+1691,Quick question: Website shows an error ASAP,technical_issue
+1432,Why was I charged twice? Thanks I need this resolved today.,billing
+1402,I have a billing question,billing
+1167,Track my order,order_status
+1354,i want to initiate a refund,refund
+1395,How do I get a refund?,refund
+1793,login nahi ho raha hai,technical_issue
+1505,Why was I charged twice?,billing
+1220,order status please,order_status
+1310,Refund status for odrer 1945,refund
+1128,"please help, hello",greeting
+1713,I am getting a 500 error Is there someone I can call?,technical_issue
+1344,"i canceled my order, need refund",refund
+1768,Quick question: Payment gateway failed ASAP,technical_issue
+1611,Mujhe complain karna hai Please respond soon.,complaint
+1753,password reset link not working I need this resolved today.,technical_issue
+1231,I want to know delivery status,order_status
+1636,My order arrived late and damaged,complaint
+1330,Please process my refund,refund
+1385,Mujhe refund chahiye,refund
+1024,"Hello, mujhe assistance chahiye",greeting
+1639,My order arrived late and damaged - user,complaint
+1602,"Please help, I want a refund and compensation",complaint
+1010,"hi, kya aap help kar sakte ho?",greeting
+1421,Can I change payment method?,billing
+1190,Quick question: Has my order shipped?,order_status
+1357,Refund for my order I need this resolved today.,refund
+1550,This is unacceptable,complaint
+1020,Hi team,greeting
+1087,Hey there Please,greeting
+1093,"Hi, kya aap help kar sakte ho?",greeting
+1461,there is a charge i don't recognize,billing
+1327,Quick question: Refund kab milega? - user,refund
+1102,Good evening,greeting
+1748,"hi, login nahi ho raha hai",technical_issue
+1613,I want a refnd and compensation,complaint
+1519,Payment failed but I was charged,billing
+1425,Why was I charged twice?,billing
+1239,Order status please,order_status
+1285,My refund hasn't arrived,refund
+1098,Good evening,greeting
+1365,Please process my refund,refund
+1337,Refund kab milega?,refund
+1182,"Hi, Mera order kab aayega?",order_status
+1192,I want to know delivery status,order_status
+1103,"Quick question: Hello, mujhe assistance chahiye",greeting
+1541,Very disappointed with the service,complaint
+1122,"Hey, can someone assist me?",greeting
+1185,has my order shipped? thanks,order_status
+1625,This product is defective,complaint
+1224,Mera order kab aayega?,order_status
+1728,Payment gateway failed,technical_issue
+1543,mujhe complain karna hai,complaint
+1084,"Hey, can someone assist me?",greeting
+1186,Kya mera order dispatch ho gaya?,order_status
+1469,Why was I charged twice?,billing
+1227,I want to know delivery status,order_status
+1009,"FYI: Hello, mujhe assistance chahiye",greeting
+1511,invoice for my order,billing
+1434,How do I update my billing info?,billing
+1708,I can't login to my account,technical_issue
+1127,"Hi, kya aap help kar sakte ho?",greeting
+1595,My order arrived late and damaged Please respond soon.,complaint
+1710,"Please help, App not working after update",technical_issue
+1291,"I returned the item, when will I get my money? - user",refund
+1351,how do i get a refund?,refund
+1268,please process my refund,refund
+1303,"Please help, I returned the item, when will I get my money?",refund
+1252,order id 3852 - what's the status?,order_status
+1523,Why was I charged twice?,billing
+1668,Payment gateway failed I tried contacting earlier.,technical_issue
+1113,"Hello, mujhe assistance chahiye",greeting
+1477,Invoice for my order I tried contacting earlier.,billing
+1164,Track my order,order_status
+1700,My coupon code isn't applying,technical_issue
+1522,"Please help, How do I update my billing info?",billing
+1110,Hi team,greeting
+1643,I want to speak to a manager,complaint
+1467,How do I update my billing info?,billing
+1367,Please process my refund I tried contacting earlier.,refund
+1729,My coupon code isn't applying,technical_issue
+1427,Payment receipt chahiye,billing
+1517,Payment failed but I was charged,billing
+1692,password reset link not working,technical_issue
+1156,Track my order,order_status
+1635,I received the wrong item,complaint
+1686,App not working after update,technical_issue
+1719,Password reset link not working Thanks,technical_issue
+1426,I have a billing question,billing
+1397,My refund hasn't arrived,refund
+1761,FYI: Website shows an error,technical_issue
+1588,"Hi, I want to file a complaint",complaint
+1496,Payment receipt chahiye I tried contacting earlier.,billing
+1366,Refund kab milega? Please,refund
+1325,Refund for my order,refund
+1097,"Quick question: Hi, I need help",greeting
+1507,Payment failed but I was charged,billing
+1773,I am getting a 500 error,technical_issue
+1408,Why was I charged twice? Is there someone I can call?,billing
+1368,"I canceled my order, need refund",refund
+1551,"Please help, Very disappointed with the service",complaint
+1041,"hi, i need help",greeting
+1065,"Hello, customer support",greeting
+1082,"Hey, mera ek sawaal hai I tried contacting earlier.",greeting
+1261,Order ID 4453 - what's the status?,order_status
+1665,I want to file a complaint,complaint
+1170,Mera order kab aayega? I tried contacting earlier.,order_status
+1633,service bahut bekaar thi,complaint
+1575,Very disappointed with the service,complaint
+1316,I want a refund,refund
+1617,I want to speak to a manager,complaint
+1783,fyi: i can't login to my account,technical_issue
+1417,"Please help, Why was I charged twice?",billing
+1452,FYI: Invoice for my order,billing
+1407,quick question: explain this transaction,billing
+1529,There is a charge I don't recognize,billing
+1075,Good morning ASAP,greeting
+1254,FYI: My order hasn't arrived yet,order_status
+1226,"Please help, Has my order shipped? Please",order_status
+1178,"Please help, Kya mera order dispatch ho gaya? Thanks",order_status
+1028,"Hey, mera ek sawaal hai I tried contacting earlier.",greeting
+1676,Quick question: I am getting a 500 error,technical_issue
+1666,Quick question: Mujhe complain karna hai,complaint
+1503,Quick question: I have a billing question,billing
+1165,i want to know delivery status,order_status
+1739,i am getting a 500 error I tried contacting earlier.,technical_issue
+1245,order id 7001 - what's the status?,order_status
+1628,Mujhe complain karna hai,complaint
+1033,Hey there,greeting
+1515,"Hi, I have a billing question",billing
+1219,Has my order shipped?,order_status
+1022,hello,greeting
+1589,I want to speak to a manager,complaint
+1281,I want to initiate a refund,refund
+1752,Quick question: I am getting a 500 error,technical_issue
+1163,Order ID 2622 - what's the status?,order_status
+1153,Mera order kab aayega? Please,order_status
+1624,My order arrived late and damaged Is there someone I can call?,complaint
+1475,I have a billing question Thanks,billing
+1737,"Hi, Login nahi ho raha hai",technical_issue
+1168,quick question: has my order shipped? Please respond soon.,order_status
+1531,There is a charge I don't recognize,billing
+1376,Refund kab milega?,refund
+1014,good morning - user Please respond soon.,greeting
+1672,App freeze kar raha hai,technical_issue
+1158,Has my order shipped?,order_status
+1377,please process my refnd,refund
+1465,Mere account se double charge hua,billing
+1663,I want a refund and compensation,complaint
+1559,Service bahut bekaar thi,complaint
+1145,Order ID 1153 - what's the status? Is there someone I can call?,order_status
+1112,Good morning Please I tried contacting earlier.,greeting
+1711,"Hi, Login nahi ho raha hai",technical_issue
+1592,I want a refund and compensation Is there someone I can call?,complaint
+1053,"Hi, Hi",greeting
+1275,Please process my refund Please,refund
+1424,How do I update my billing info? Thanks,billing
+1418,There is a charge I don't recognize,billing
+1034,Hi,greeting
+1683,Password reset link not working,technical_issue
+1717,"Hi, My coupon code isn't applying",technical_issue
+1160,please update on my order,order_status
+1644,Service bahut bekaar thi Thanks Please respond soon.,complaint
+1172,Has my odrer shipped?,order_status
+1266,FYI: My order hasn't arrived yet,order_status
+1734,The app is crashing,technical_issue
+1123,Good evening Is there someone I can call?,greeting
+1236,I want to know delivery status,order_status
+1650,Service bahut bekaar thi I tried contacting earlier.,complaint
+1516,"Hi, Explain this transaction",billing
+1050,Good evening,greeting
+1136,Order ID 3492 - what's the status? ASAP,order_status
+1138,Kya mera order dispatch ho gaya? Is there someone I can call?,order_status
+1171,"Please help, I want to know delivery status Please respond soon.",order_status
+1765,My coupon code isn't applying Is there someone I can call?,technical_issue
+1590,I received the wrong item,complaint
+1437,payment failed but i was charged,billing
+1299,I want a refund,refund
+1049,Hey there,greeting
+1021,Quick question: Good evening,greeting
+1292,Refund for my order,refund
+1656,"please help, mujhe complain karna hai",complaint
+1732,App freeze kar raha hai,technical_issue
+1599,this is unacceptable thanks,complaint
+1677,Payment gateway failed,technical_issue
+1784,password reset link not working - user,technical_issue
+1489,payment failed but i was charged thanks,billing
+1271,I want to initiate a refund,refund
+1321,"I canceled my order, need refund",refund
+1680,Quick question: App freeze kar raha hai ASAP,technical_issue
+1416,Why was I charged twice?,billing
+1199,FYI: My order hasn't arrived yet,order_status
+1699,app freeze kar raha hai,technical_issue
+1727,Payment gateway failed Please,technical_issue
+1272,How do I get a refund?,refund
+1334,Refund for my order,refund
+1154,I want to know delivery status,order_status
+1484,How do I update my billing info?,billing
+1204,Where is my order?,order_status
+1600,I want a refund and compensation,complaint
+1779,The app is crashing I need this resolved today.,technical_issue
+1449,"Hi, Can I change payment method? Please Is there someone I can call?",billing
+1059,"hi, i need help",greeting
+1690,I can't login to my account - user,technical_issue
+1709,"Please help, Login nahi ho raha hai",technical_issue
+1176,Order tracking kar ke batao,order_status
+1422,"please help, i have a billing question please",billing
+1107,"Hello, customer support Thanks I need this resolved today.",greeting
+1530,FYI: I have a billing question,billing
+1225,When will my order be delivered?,order_status
+1428,Quick question: I have a billing question,billing
+1438,Payment failed but I was charged,billing
+1648,I want to speak to a manager,complaint
+1253,Kya mera order dispatch ho gaya?,order_status
+1760,The app is crashing,technical_issue
+1304,Mujhe refund chahiye,refund
+1074,Good evening,greeting
+1527,Invoice for my order,billing
+1382,How do I get a refund?,refund
+1016,Hi team Thanks,greeting
+1270,Please process my refund Thanks,refund
+1521,Explain this transaction,billing
+1389,I want a refund - user,refund
+1500,Payment receipt chahiye,billing
+1363,Refund kab milega?,refund
+1539,Service bahut bekaar thi ASAP,complaint
+1189,My order hasn't arrived yet I tried contacting earlier.,order_status
+1228,fyi: order id 8489 - what's the status?,order_status
+1077,"Hi, I need help",greeting
+1497,I have a billing question Thanks Is there someone I can call?,billing
+1679,Password reset link not working,technical_issue
+1433,"Hi, Invoice for my order",billing
+1414,I have a billing question Please,billing
+1007,Hello,greeting
+1131,Hello,greeting
+1140,Where is my order?,order_status
+1450,Payment failed but I was charged - user,billing
+1544,This is unacceptable Thanks,complaint
+1560,This is unacceptable - user,complaint
+1129,"Hello, mujhe assistance chahiye",greeting
+1685,App freeze kar raha hai Please,technical_issue
+1390,"I canceled my order, need refund",refund
+1258,My order hasn't arrived yet,order_status
+1687,My coupon code isn't applying,technical_issue
+1042,quick question: hello Please respond soon.,greeting
+1248,When will my order be delivered?,order_status
+1693,My coupon code isn't applying,technical_issue
+1013,"Hello, mujhe assistance chahiye",greeting
+1651,I want to file a complaint Is there someone I can call?,complaint
+1149,Where is my order?,order_status
+1460,Explain this transaction Please respond soon.,billing
+1026,"please help, hey, mera ek sawaal hai Is there someone I can call?",greeting
+1375,Refund kab milega? Please respond soon.,refund
+1086,"Please help, Hi, kya aap help kar sakte ho?",greeting
+1386,Quick question: How do I get a refund?,refund
+1242,Mera order kab aayega?,order_status
+1394,Mujhe refund chahiye ASAP,refund
+1738,I can't login to my account,technical_issue
+1776,I am getting a 500 error,technical_issue
+1792,FYI: Password reset link not working,technical_issue
+1155,when will my order be delivered?,order_status
+1305,Refund for my order,refund
+1355,Quick question: How do I get a refund?,refund
+1018,"Hello, mujhe assistance chahiye",greeting
+1085,"Hello, mujhe assistance chahiye",greeting
+1148,FYI: When will my order be delivered?,order_status
+1532,"Please help, How do I update my billing info?",billing
+1570,very disappointed with the service please,complaint
+1215,Please update on my order ASAP,order_status
+1733,Password reset link not working,technical_issue
+1664,I received the wrong item,complaint
+1564,mujhe complain karna hai please,complaint
+1262,When will my order be delivered?,order_status
+1444,FYI: How do I update my billing info? Thanks,billing
+1240,Please update on my order,order_status
+1468,Why was I charged twice?,billing
+1273,"Please help, Refund status for order 2946",refund
+1638,Service bahut bekaar thi,complaint
+1027,Hello,greeting
+1313,"I canceled my order, need refund",refund
+1763,Quick question: Website shows an error,technical_issue
+1296,Mujhe refund chahiye Thanks,refund
+1276,Refund status for order 5902,refund
+1524,Payment failed but I was charged,billing
+1647,My order arrived late and damaged,complaint
+1039,Good morning Thanks,greeting
+1342,"I returned the item, when will I get my money? I tried contacting earlier.",refund
+1640,I want to file a complaint,complaint
+1379,"I returned the item, when will I get my money?",refund
+1724,Quick question: I can't login to my account,technical_issue
+1554,fyi: this is unacceptable Please respond soon.,complaint
+1125,"Hello, customer support ASAP",greeting
+1681,Login nahi ho raha hai,technical_issue
+1312,How do I get a refund?,refund
+1267,Mera order kab aayega?,order_status
+1749,My coupon code isn't applying,technical_issue
+1597,I want to file a complaint,complaint
+1238,Mera order kab aayega?,order_status
+1143,has my order shipped? please,order_status
+1730,Website shows an error,technical_issue
+1736,App not working after update I tried contacting earlier.,technical_issue
+1269,"Hi, I returned the item, when will I get my money? ASAP",refund
+1429,Quick question: Payment failed but I was charged I need this resolved today.,billing
+1373,"Please help, I want to initiate a refund",refund
+1572,I want to speak to a manager,complaint
+1040,"Hi, Good evening",greeting
+1353,"I canceled my order, need refund",refund
+1246,Mera order kab aayega?,order_status
+1297,"I canceled my order, need refund",refund
+1756,FYI: App freeze kar raha hai,technical_issue
+1188,Kya mera order dispatch ho gaya?,order_status
+1510,Payment receipt chahiye,billing
+1247,"Please help, Order ID 5566 - what's the status? Please",order_status
+1735,App not working after update,technical_issue
+1747,app freeze kar raha hai,technical_issue
+1017,"Hi, kya aap help kar sakte ho?",greeting
+1594,Service bahut bekaar thi,complaint
+1618,I want to file a complaint Is there someone I can call?,complaint
+1488,Payment receipt chahiye,billing
+1525,I have a billing question Please respond soon.,billing
+1137,I want to know delivery status Please,order_status
+1256,I want to know delivery status Please I need this resolved today.,order_status
+1645,Mujhe complain karna hai - user,complaint
+1121,Good evening,greeting
+1374,Refund status for order 4621,refund
+1255,"Hi, Has my order shipped?",order_status
+1295,I want to initiate a refund Thanks,refund
+1003,Hi - user,greeting
+1448,explain this transaction,billing
+1442,explain this transaction Please respond soon.,billing
+1607,My order arrived late and damaged Please,complaint
+1586,very disappointed with the service,complaint
+1181,Has my order shipped? - user,order_status
+1480,"Please help, Explain this transaction Please respond soon.",billing
+1230,My order hasn't arrived yet,order_status
+1419,Payment receipt chahiye Please,billing
+1282,I want a refund,refund
+1447,why was i charged twice?,billing
+1791,Quick question: The app is crashing ASAP,technical_issue
+1232,when will my order be delivered?,order_status
+1696,Login nahi ho raha hai,technical_issue
+1615,Mujhe complain karna hai,complaint
+1797,Website shows an error,technical_issue
+1571,Mujhe complain karna hai,complaint
+1580,i received the wrong item - user,complaint
+1403,Explain this transaction Thanks,billing
+1233,My odrer hasn't arrived yet,order_status
+1504,Mere account se double charge hua,billing
+1212,Order status please,order_status
+1412,"please help, i have a billing question",billing
+1667,Payment gateway failed Please,technical_issue
+1070,Hello,greeting
+1043,"Hi, I need help",greeting
+1790,"Please help, The app is crashing",technical_issue
+1223,Order tracking kar ke batao,order_status
+1336,Mujhe refund chahiye,refund
+1565,i want to speak to a manager,complaint
+1453,Payment failed but I was charged Thanks,billing
+1369,I want to initiate a refund,refund
+1073,"Hey, can someone assist me?",greeting
+1704,FYI: I am getting a 500 error,technical_issue
+1785,Quick question: Website shows an error Thanks,technical_issue
+1767,I am getting a 500 error,technical_issue
+1005,FYI: Hi team ASAP,greeting
+1068,"Hey, mera ek sawaal hai - user",greeting
+1064,Hi,greeting
+1759,app not working after update,technical_issue
+1446,explain this transaction please I need this resolved today.,billing
+1598,FYI: This product is defective,complaint
+1078,"Hey, mera ek sawaal hai - user",greeting
+1558,This is unacceptable,complaint
+1430,mere account se double charge hua,billing
+1184,"Hi, When will my order be delivered? Please respond soon.",order_status
+1758,login nahi ho raha hai,technical_issue
+1431,i have a billing question,billing
+1196,Has my order shipped? ASAP,order_status
+1284,"I canceled my order, need refund",refund
+1096,"FYI: Hello, customer support",greeting
+1542,This product is defective,complaint
+1718,Password reset link not working ASAP,technical_issue
+1623,I received the wrong item,complaint
+1743,App freeze kar raha hai,technical_issue
+1626,My order arrived late and damaged,complaint
+1658,My order arrived late and damaged,complaint
+1535,Very disappointed with the service,complaint
+1492,There is a charge I don't recognize,billing
+1207,"Hi, Has my order shipped?",order_status
+1195,kya mera order dispatch ho gaya?,order_status
+1616,Very disappointed with the service ASAP,complaint
+1786,I am getting a 500 error Please,technical_issue
+1320,"Hi, I want a refund",refund
+1201,FYI: Kya mera order dispatch ho gaya?,order_status
+1302,Please process my refund Is there someone I can call?,refund
+1585,My order arrived late and damaged Please,complaint
+1714,website shows an error,technical_issue
+1659,Quick question: I want to speak to a manager,complaint
+1653,my order arrived late and damaged,complaint
+1443,How do I update my billing info?,billing
+1762,Quick question: App freeze kar raha hai,technical_issue
+1440,"Hi, There is a charge I don't recognize",billing
+1056,"hi, hi, kya aap help kar sakte ho?",greeting
+1731,Login nahi ho raha hai,technical_issue
+1501,"Hi, Mere account se double charge hua",billing
+1420,"Please help, Can I change payment method?",billing
+1286,Please process my refund,refund
+1360,FYI: Refund for my order,refund
+1674,"Hi, App not working after update",technical_issue
+1054,good morning,greeting
+1378,I want a refund,refund
+1063,"Hey, can someone assist me?",greeting
+1301,Refund for my odrer,refund
+1579,very disappointed with the service,complaint
+1413,Why was I charged twice?,billing
+1008,"Hi, kya aap help kar sakte ho?",greeting
+1091,"Hi, kya aap help kar sakte ho? Thanks",greeting
+1352,Refund kab milega?,refund
+1556,This is unacceptable,complaint
+1311,i want a refund I need this resolved today.,refund
+1754,"Hi, App not working after update",technical_issue
+1324,Refund for my order - user,refund
+1689,fyi: i can't login to my account,technical_issue
+1200,Has my order shipped?,order_status
+1457,Can I change payment method?,billing
+1399,I want to initiate a refund,refund
+1298,"I returned the item, when will I get my money?",refund
+1463,There is a charge I don't recognize,billing
+1657,service bahut bekaar thi,complaint
+1150,Track my order,order_status
+1000,"hi, hi, kya aap help kar sakte ho?",greeting
+1142,Where is my order? ASAP,order_status
+1222,FYI: I want to know delivery status Please,order_status
+1092,Hi team - user,greeting
+1062,"Hi, kya aap help kar sakte ho?",greeting
+1506,Invoice for my order,billing
+1751,website shows an error I tried contacting earlier.,technical_issue
+1388,Refund for my order ASAP,refund
+1111,"Hey, mera ek sawaal hai",greeting
+1071,"Please help, Hi team",greeting
+1576,Mujhe complain karna hai,complaint
+1726,the app is crashing,technical_issue
+1180,Order ID 7929 - what's the status?,order_status
+1455,Why was I charged twice?,billing
+1605,I want to speak to a manager,complaint
+1574,My order arrived late and damaged,complaint
+1474,Can I change payment method?,billing
+1669,My coupon code isn't applying,technical_issue
+1498,How do I update my billing info?,billing
+1079,"Hey, can someone assist me?",greeting
+1177,My order hasn't arrived yet,order_status
+1241,"Hi, My order hasn't arrived yet",order_status
+1350,"I canceled my order, need refund",refund
+1445,Payment failed but I was charged,billing
+1441,payment receipt chahiye,billing
+1746,My coupon code isn't applying,technical_issue
+1698,Payment gateway failed,technical_issue
+1778,App freeze kar raha hai,technical_issue
+1393,My refund hasn't arrived - user Please respond soon.,refund
+1764,Password reset link not working,technical_issue
+1162,Please update on my order,order_status
+1561,I want to file a complaint Thanks,complaint
+1249,Quick question: Kya mera order dispatch ho gaya?,order_status
+1244,Order status please,order_status
+1721,I am getting a 500 error ASAP I need this resolved today.,technical_issue
+1410,i have a billing question - user,billing
+1583,Mujhe complain karna hai ASAP,complaint
+1662,I want a refund and compensation,complaint
+1712,My coupon code isn't applying Please respond soon.,technical_issue
+1798,"hi, my coupon code isn't applying",technical_issue
+1569,"Please help, This is unacceptable",complaint
+1333,Refund kab milega?,refund
+1109,Quick question: Good evening - user,greeting
+1415,Why was I charged twice?,billing
+1675,I am getting a 500 error,technical_issue
+1520,Can I change payment method?,billing
+1130,"Hello, customer support",greeting
+1356,"Please help, Refund kab milega? I need this resolved today.",refund
+1289,Mujhe refund chahiye,refund
+1174,My order hasn't arrived yet,order_status
+1472,Can I change payment method?,billing
+1769,Payment gateway failed,technical_issue
+1359,"I returned the item, when will I get my money? - user",refund
+1115,Good morning,greeting
+1486,Quick question: Invoice for my order ASAP I tried contacting earlier.,billing
+1066,Hey there Please respond soon.,greeting
+1030,"hi, hello",greeting
+1499,"Hi, Explain this transaction",billing
+1464,Why was I charged twice?,billing
+1332,My refund hasn't arrived,refund
+1772,Payment gateway failed,technical_issue
+1187,My order hasn't arrived yet Thanks,order_status
+1621,Quick question: My order arrived late and damaged,complaint
+1372,I want a refund,refund
+1264,Mera order kab aayega?,order_status
+1147,Order tracking kar ke batao - user,order_status
+1229,Order status please ASAP,order_status
+1237,When will my order be delivered?,order_status
+1481,"Please help, Payment receipt chahiye",billing
+1619,My order arrived late and damaged,complaint
+1695,login nahi ho raha hai thanks,technical_issue
+1466,explain this transaction thanks,billing
+1099,Hi team,greeting
+1479,I have a billing question,billing
+1095,"Hello, mujhe assistance chahiye",greeting
+1134,Mera order kab aayega?,order_status
+1581,I received the wrong item,complaint
+1476,I have a billing question Please respond soon.,billing
+1080,"Hey, mera ek sawaal hai",greeting
+1546,I received the wrong item,complaint
+1202,my order hasn't arrived yet I need this resolved today.,order_status
+1340,refund status for order 8916 - user,refund
+1670,My coupon code isn't applying,technical_issue
+1364,Refund status for order 4290 - user,refund
+1456,Quick question: Payment receipt chahiye,billing
+1606,i want to file a complaint,complaint
+1610,My order arrived late and damaged I tried contacting earlier.,complaint
+1183,has my order shipped?,order_status
+1401,Can I change payment method?,billing
+1436,how do i update my billing info?,billing
+1720,Login nahi ho raha hai,technical_issue
+1055,FYI: Good morning,greeting
+1392,Please process my refund Thanks,refund
+1108,"Hey, can someone assist me?",greeting
+1631,Quick question: This is unacceptable,complaint
+1482,Can I change payment method?,billing
+1775,My coupon code isn't applying,technical_issue
+1133,Hey there,greeting
+1051,"Please help, Hi, kya aap help kar sakte ho?",greeting
+1705,The app is crashing,technical_issue
+1553,I want to file a complaint,complaint
+1771,"Please help, Website shows an error",technical_issue
+1627,This product is defective,complaint
+1682,App freeze kar raha hai Please,technical_issue
+1072,"Hey, mera ek sawaal hai",greeting
+1175,I want to know delivery status Please respond soon.,order_status
+1250,My order hasn't arrived yet,order_status
+1587,i want to speak to a manager,complaint
+1290,Mujhe refund chahiye,refund
+1144,Track my order,order_status
+1277,Please process my refund,refund
+1766,Website shows an error,technical_issue
+1562,My order arrived late and damaged,complaint
+1358,Refund status for order 6315 - user,refund
+1555,Mujhe complain karna hai,complaint
+1211,Order status please,order_status
+1104,"Hey, mera ek sawaal hai Please",greeting
+1526,FYI: How do I update my billing info?,billing
+1799,I can't login to my account Is there someone I can call?,technical_issue
+1637,I received the wrong item Thanks,complaint
+1015,"Hi, kya aap help kar sakte ho? - user",greeting
+1117,"Hello, customer support",greeting
+1280,Quick question: I want to initiate a refund Thanks,refund
+1161,quick question: kya mera order dispatch ho gaya?,order_status
+1740,I can't login to my account,technical_issue
+1279,"I returned the item, when will I get my money?",refund
+1120,Good evening,greeting
+1451,i have a billing question,billing
+1326,Refund for my order,refund
+1545,very disappointed with the service,complaint
+1283,I want to initiate a refund ASAP,refund
+1293,Please process my refund ASAP,refund
+1197,My order hasn't arrived yet Please,order_status
+1205,Order status please,order_status
+1328,"I returned the item, when will I get my money?",refund
+1214,Quick question: Kya mera order dispatch ho gaya? ASAP,order_status
+1654,This is unacceptable,complaint
+1673,Login nahi ho raha hai Please,technical_issue
+1745,App freeze kar raha hai Please,technical_issue
+1023,Hey there,greeting
+1319,"I returned the item, when will I get my money?",refund
+1755,"Hi, The app is crashing Is there someone I can call?",technical_issue
+1105,"Hello, mujhe assistance chahiye",greeting
+1047,"Hi, Good evening",greeting
+1478,Payment receipt chahiye,billing
+1781,FYI: I am getting a 500 error,technical_issue
+1089,Hello,greeting
+1608,service bahut bekaar thi,complaint
+1045,"Please help, Good evening",greeting
+1318,"Please help, Refund status for order 1256 Thanks",refund
+1004,"FYI: Hi, I need help ASAP",greeting
+1118,Hello Please respond soon.,greeting
+1534,I want to speak to a manager,complaint
+1396,Quick question: Refund status for order 8015,refund
+1470,Payment receipt chahiye,billing
+1037,hi team,greeting
+1210,My order hasn't arrived yet ASAP,order_status
+1135,FYI: Order tracking kar ke batao,order_status
+1528,Why was I charged twice?,billing
+1100,Hello,greeting
+1146,Has my order shipped?,order_status
+1335,Refund kab milega?,refund
+1317,"Hi, I returned the item, when will I get my money? Please I tried contacting earlier.",refund
+1536,quick question: service bahut bekaar thi,complaint
+1495,Can I change payment method?,billing
+1348,"Hi, I canceled my order, need refund Please",refund
+1194,Order tracking kar ke batao,order_status
+1157,FYI: Mera order kab aayega? Thanks,order_status
+1512,There is a charge I don't recognize Please,billing
+1494,FYI: Invoice for my order - user,billing
+1025,hi team,greeting
+1787,The app is crashing,technical_issue
+1454,I have a billing question,billing
+1094,"Hi, kya aap help kar sakte ho?",greeting
+1794,App not working after update ASAP,technical_issue
+1038,Hello,greeting
+1383,How do I get a refund?,refund
+1114,"Quick question: Hello, customer support",greeting
+1774,App freeze kar raha hai,technical_issue
+1715,Login nahi ho raha hai,technical_issue
+1537,"Please help, Very disappointed with the service",complaint
+1221,Mera order kab aayega? Thanks,order_status
+1309,please process my refund,refund
+1462,can i change payment method?,billing
+1380,I want to initiate a refund - user,refund
+1243,FYI: Order ID 1939 - what's the status?,order_status
+1508,Invoice for my order,billing
+1088,"hey, mera ek sawaal hai",greeting
+1757,My coupon code isn't applying - user Is there someone I can call?,technical_issue
+1278,"FYI: I canceled my order, need refund",refund
+1032,Hi team,greeting
+1322,I want to initiate a refund Please,refund
+1722,The app is crashing Thanks I tried contacting earlier.,technical_issue
+1789,My coupon code isn't applying Is there someone I can call?,technical_issue
+1119,"Hi, kya aap help kar sakte ho?",greeting
+1609,Quick question: I want to speak to a manager,complaint
+1191,FYI: Mera order kab aayega?,order_status
+1398,Mujhe refund chahiye,refund
+1620,I want a refund and compensation,complaint
+1584,This is unacceptable,complaint
+1169,order status please,order_status
+1547,I want to file a complaint I need this resolved today.,complaint
+1641,I want to file a complaint,complaint
+1384,Refund status for order 7431,refund
+1347,Refund status for order 8790,refund
+1031,Hey there,greeting
+1287,How do I get a refund?,refund
+1152,Where is my order? Is there someone I can call?,order_status
+1067,"hi, kya aap help kar sakte ho?",greeting
+1362,I want a refund,refund
+1339,quick question: i want to initiate a refund please,refund
+1701,"please help, app freeze kar raha hai asap",technical_issue
+1591,Quick question: Service bahut bekaar thi,complaint
+1213,Order ID 7937 - what's the status? ASAP,order_status
+1019,Good evening,greeting
+1548,I want to file a complaint,complaint
+1568,This product is defective,complaint
+1323,Refund kab milega?,refund
+1694,Password reset link not working,technical_issue
+1742,The app is crashing Please,technical_issue
+1578,i want to file a complaint please,complaint
+1306,Please process my refund,refund
+1533,Why was I charged twice?,billing
+1057,Hi team Is there someone I can call?,greeting
+1423,How do I update my billing info?,billing
+1473,"Please help, Payment failed but I was charged",billing
+1343,Please process my refund,refund
+1549,I want a refund and compensation I tried contacting earlier.,complaint
+1471,Payment receipt chahiye,billing
+1642,Mujhe complain karna hai Please respond soon.,complaint
+1159,Has my order shipped? I tried contacting earlier.,order_status
+1493,I have a billing question,billing
+1139,Order ID 9742 - what's the status?,order_status
+1661,I want to speak to a manager,complaint
+1036,Hi,greeting
+1485,"Hi, Explain this transaction Thanks",billing
+1490,"Please help, Can I change payment method?",billing
+1688,Payment gateway failed,technical_issue
+1346,refund kab milega? Please respond soon.,refund
+1338,i want a refund I need this resolved today.,refund
+1198,Quick question: Order ID 3419 - what's the status?,order_status
+1179,Where is my order?,order_status
+1029,"Hi, I need help",greeting
+1630,This product is defective,complaint
+1582,I want to speak to a manager - user,complaint
+1741,I can't login to my account I tried contacting earlier.,technical_issue
+1405,Explain this transaction,billing
+1349,I want to initiate a refund,refund
+1341,FYI: Mujhe refund chahiye Please respond soon.,refund
+1702,My coupon code isn't applying I need this resolved today.,technical_issue
+1116,"Hi, Hello",greeting
+1006,"Please help, Hey, mera ek sawaal hai Please",greeting
+1331,Refund kab milega?,refund
+1563,I received the wrong item,complaint
+1518,can i change payment method?,billing
+1307,Refund status for order 2341 Please respond soon.,refund
+1315,refund kab milega?,refund
+1069,"Hey, can someone assist me?",greeting
+1260,has my order shipped? Is there someone I can call?,order_status
+1288,Refund for my order,refund
+1706,I can't login to my account ASAP,technical_issue
+1206,My order hasn't arrived yet Please,order_status
+1655,I want to file a complaint,complaint
+1011,"Hey, can someone assist me?",greeting
+1217,Order ID 4891 - what's the status?,order_status
+1652,I received the wrong item,complaint
+1573,I want a refund and compensation,complaint

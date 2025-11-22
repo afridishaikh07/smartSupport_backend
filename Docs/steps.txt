@@ -1,0 +1,60 @@
+Files I generated (download links)
+
+Download dataset — intent_dataset_english_hinglish.csv (≈800 rows, English + Hinglish)
+
+Download Colab notebook — train_colab_notebook.ipynb (open in Google Colab, Runtime → Run all)
+
+Download training script — train_script.py (run locally / on VM)
+
+Download FastAPI app — fastapi_inference.py (serves /predict)
+
+Quick next steps (do this now)
+
+1. Open the Colab notebook (train_colab_notebook.ipynb) in Google Colab.
+
+Upload the CSV into Colab (or mount Drive).
+
+Run all cells. It will install libs and train DistilBERT.
+
+2. After training the model, the notebook saves the model to ./saved_intent_model.
+
+3. Download that folder and place it alongside fastapi_inference.py, or run FastAPI inside the same environment.
+
+Example: uvicorn fastapi_inference:app --host 0.0.0.0 --port 8000
+
+4. Test:
+
+POST to /predict with JSON {"texts":["Where is my order?","Mera order kab aayega?"]}
+
+Tips & suggestions
+
+If you use Colab free GPU, set batch sizes as in the notebook (16/32) — works fine.
+
+If accuracy is low:
+
+increase epochs to 4–5,
+
+add more Hinglish variants,
+
+experiment with learning rate (2e-5–5e-5).
+
+To connect with your Groq RAG system:
+
+call the /predict endpoint first,
+
+route to Groq with the predicted intent and any relevant documents.
+
+If you want I can:
+
+Expand dataset with more Hinglish slang / typos.
+
+Create a Dockerfile + deployment guide for the FastAPI app.
+
+Hook the FastAPI into your Groq chatbot with example routing code.
+
+========
+pip install -r requirements.txt
+pip3 install -r requirements.txt
+
+python3 -m uvicorn fastapi_inference:app --reload --port 8000
+
