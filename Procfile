@@ -1,0 +1,1 @@
+web: uvicorn fastapi_inference:app --host 0.0.0.0 --port $PORT
