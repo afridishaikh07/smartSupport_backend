@@ -6,24 +6,28 @@ import torch
 import numpy as np
 from functools import lru_cache
 
-app = FastAPI(title="Intent Classifier API")
+app = FastAPI(title="Customer Support Intent Classifier API")
 
-HF_MODEL = "afridi15/customer-support-intents"
+HF_MODEL = "vineetsharma/customer-support-intent-albert"
 
 
 class PredictRequest(BaseModel):
-    texts: list
+    texts: list[str]
 
 
-# 🔥 IMPORTANT: Lazy import + lazy load model during runtime ONLY
+# Lazy load model ONCE (during first request)
 @lru_cache()
 def load_model():
-    from transformers import AutoTokenizer, AutoModelForSequenceClassification  # lazy import
+    from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
     tokenizer = AutoTokenizer.from_pretrained(HF_MODEL)
     model = AutoModelForSequenceClassification.from_pretrained(HF_MODEL)
     model.eval()
-    return tokenizer, model
+
+    # Extract id2label mapping from config
+    id2label = model.config.id2label
+
+    return tokenizer, model, id2label
 
 
 @app.get("/health")
@@ -33,8 +37,9 @@ def health():
 
 @app.post("/predict")
 def predict(req: PredictRequest):
-    tokenizer, model = load_model()  # loaded only at runtime
+    tokenizer, model, id2label = load_model()
 
+    # tokenize input
     enc = tokenizer(
         req.texts,
         truncation=True,
@@ -43,14 +48,20 @@ def predict(req: PredictRequest):
     )
 
     with torch.no_grad():
-        out = model(**enc)
+        output = model(**enc)
 
-    probs = torch.nn.functional.softmax(out.logits, dim=-1).cpu().numpy()
-    preds = np.argmax(probs, axis=1).tolist()
-    scores = probs.max(axis=1).tolist()
+    # softmax
+    probs = torch.nn.functional.softmax(output.logits, dim=-1).cpu().numpy()
+    pred_ids = np.argmax(probs, axis=1)
 
-    return {"preds": preds, "scores": scores}
+    # convert ids -> labels
+    pred_labels = [id2label[int(i)] for i in pred_ids]
 
+    return {
+        "pred_ids": pred_ids.tolist(),
+        "pred_labels": pred_labels,
+        "scores": probs.max(axis=1).tolist()
+    }
 
 
 # # fastapi_inference.py
